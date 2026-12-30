@@ -1,0 +1,23 @@
+{
+  "title": "Exact Harborth Constants for Exponent-4 Abelian Groups C_4^b and C_2 + C_4^b, Six LRAT-Certified Constants, and Lower Bounds for s(C_6^9) and eta(C_6^9)",
+  "upload_type": "dataset",
+  "description": "Self-contained proofs, explicit extremal witnesses, symmetry-broken DIMACS CNF encodings, pure-RUP LRAT UNSAT certificates (576,473 verified RUP additions, 0 RAT steps), and standalone verification scripts for exact Harborth constants of exponent-4 finite abelian groups g(C_4^b) = 2^(b+1) + 1 (all b >= 1) and g(C_2 + C_4^b) = 5 * 2^(b-1) + 1 (all b >= 1), an exact affine-plane inverse characterization for extremal subsets of C_4^b, a coset weak-Sidon master inequality for C_2^a + C_4^b yielding g(C_2^a + C_4^b) = O(2^(a/2 + b)), six LRAT-certified exact constants up to rank 5 and order 64 (four corollaries of the analytic bounds plus two strict sharpenings at C_2^3 + C_4 and C_2^2 + C_4^2), and a secondary verified Lift Lemma witness A_6(C_6^4 + C_3) >= 116 implying s(C_6^9) >= 3041 and eta(C_6^9) >= 3036 via Bhowmick's fiber transfer.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "keywords": [
+    "Harborth constant",
+    "zero-sum problems",
+    "Erdos-Ginzburg-Ziv constant",
+    "abelian groups",
+    "exponent 4",
+    "SAT",
+    "LRAT certificates"
+  ]
+}

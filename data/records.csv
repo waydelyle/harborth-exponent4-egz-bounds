@@ -1,0 +1,16 @@
+constant,group,rank,order,prior_lb,prior_ub,prior_source,theorem3_ub,certified_result,classification,witness_file,certificate_branches
+g(C_4^b) (all b>=3),C_4^b,b,4^b,2^(b+1)+1,3*2^b+1,Kemnitz 1983 (LB); Harborth 1973 (UB s=3*2^b+1),2^(b+1)+1,2^(b+1)+1 (Exact),Infinite family (Theorem 1),harborth_C4_{2..5}.json,2 branches at b=3
+g(C_4^3),C_4^3,3,64,17,25,Kemnitz 1983 (LB 17); Harborth 1973 (s=25),17,17 (Exact),Corollary of Thm 1 + LRAT,harborth_C4_3_size16.json,g_C4_3_K17_B1..B2
+g(C_4^4),C_4^4,4,256,33,49,Kemnitz 1983 (LB 33); Harborth 1973 (s=49),33,33 (Exact),Theorem 1 + DP witness,harborth_C4_4_size32.json,analytic
+g(C_4^5),C_4^5,5,1024,65,97,Kemnitz 1983 (LB 65); Harborth 1973 (s=97),65,65 (Exact),Theorem 1 + DP witness,harborth_C4_5_size64.json,analytic
+g(C_2+C_4^b) (all b>=2),C_2+C_4^b,b+1,2*4^b,5*2^(b-1)+1,2^(b+2)+1,Marchan et al. 2013 (b=1); Edel et al. 2007 (s=2^(b+2)+1),5*2^(b-1)+1,5*2^(b-1)+1 (Exact),Infinite family (Theorem 2),harborth_C2_C4_{1..4}.json,1 branch at b=2
+g(C_2+C_4^2),C_2+C_4^2,3,32,11,17,Edel et al. 2007 (s=17 via Zerdoum 2021 ch. IV),11,11 (Exact),Corollary of Thm 2 + LRAT,harborth_C2_C4_2_size10.json,g_C2_C4_2_K11
+g(C_2+C_4^3),C_2+C_4^3,4,128,21,33,Edel et al. 2007 (s=33 via Zerdoum 2021 ch. IV),21,21 (Exact),Theorem 2 + DP witness,harborth_C2_C4_3_size20.json,analytic
+g(C_2+C_4^4),C_2+C_4^4,5,512,41,65,Edel et al. 2007 (s=65 via Zerdoum 2021 ch. IV),41,41 (Exact),Theorem 2 + DP witness,harborth_C2_C4_4_size40.json,analytic
+g(C_2^2+C_4),C_2^2+C_4,3,16,7,11,Fan & Zhong 2016 (s=11 via Zerdoum 2021 ch. IV),7,7 (Exact),Corollary of Thm 3 + LRAT,harborth_C2_2_C4_size6.json,g_C2_2_C4_K7
+g(C_2^3+C_4),C_2^3+C_4,4,32,9,13,Zerdoum 2021 ch. IV (s=13),10,9 (Exact),Sharpens Thm 3 by -1 (hand proof + LRAT),harborth_C2_3_C4_size8.json,g_C2_3_C4_K9
+g(C_2^4+C_4),C_2^4+C_4,5,64,13,37,Pigeonhole s<=37 (embeds in C_2+C_4^4 with s=65),13,13 (Exact),Corollary of Thm 3 + LRAT,harborth_C2_4_C4_size12.json,g_C2_4_C4_K13_B1..B2
+g(C_2^2+C_4^2),C_2^2+C_4^2,4,64,13,33,Embeds in C_2+C_4^3 (Edel et al. 2007 s=33),14,13 (Exact),Sharpens Thm 3 by -1 (LRAT only),harborth_C2_2_C4_2_size12.json,g_C2_2_C4_2_K13_B1..B3
+A_6(C_6^4+C_3),C_6^4+C_3,5,3888,112,open,Derived baseline from Bhowmick arXiv:2611.15210v1 Lemma 2.2 (16*7=112),N/A,>= 116,Secondary EGZ witness (DP verified),egz_C6_4_C3_len116.json,DP verified
+s(C_6^9),C_6^9,9,10077696,3009,open,Derived baseline from Bhowmick Thm 3.1 + Lem 2.2 (3009); Elsholtz Thm 1.4(c) gives 2945,N/A,>= 3041,Secondary EGZ transfer (unrefereed inputs),not materialized (uses len-116 block),Bhowmick Thm 3.1 + Lem 3.2
+eta(C_6^9),C_6^9,9,10077696,3004,open,Derived from shift-and-delete on 3008-term baseline,N/A,>= 3036,Secondary EGZ transfer (mult-5 shift-delete),not materialized (uses len-116 block),mult-5 shift-and-delete
